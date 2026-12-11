@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "dns-suffix-policy-lab",
+  "title": "DNS Suffix Policy Lab",
+  "summary": "Test domain allow/deny policies with most-specific suffix matching at DNS label boundaries.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py policy.json",
+    "inputs": "ASCII DNS names, suffix rules and default action",
+    "outputs": "Offline allow/deny policy decisions",
+    "documentation": "README.md",
+    "limitations": "Not DNS enforcement or resolution; no wildcard, alias or encrypted-DNS handling."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "dns",
+    "network-security",
+    "offline",
+    "policy",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Dns",
+    "#NetworkSecurity",
+    "#Offline",
+    "#Policy",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Test domain allow/deny policies with most-specific suffix matching at DNS label boundaries. Inputs: ASCII DNS names, suffix rules and default action. Outputs: Offline allow/deny policy decisions. Limits: Not DNS enforcement or resolution; no wildcard, alias or encrypted-DNS handling.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
